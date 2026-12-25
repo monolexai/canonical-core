@@ -1,0 +1,15 @@
+[package]
+name = "canonical-core-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "The wasm-bindgen build of canonical-core: its cdylib lives here so canonical-core stays a plain rlib"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+canonical-core = { path = "..", features = ["wasm"] }
